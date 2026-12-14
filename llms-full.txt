@@ -142,6 +142,25 @@ Generated: 2026-12-14. Canonical site: https://scottsdalesprinters.com. Indexabl
 - Seated capacity is published. Luggage and whether a vehicle suits a particular occasion are confirmed with us, not assumed from the seat count.
 - Availability is checked separately and is point-in-time until the website creates a hold through its own guarded customer flow.
 
+## Choose a vehicle by group size
+
+- Parties and celebrations: Limo Party Sprinter (13 Pax), seats 13, $175/hour, 4-hour minimum.
+- Parties and celebrations: Ultra Luxury Party Sprinter, seats 15, $250/hour, 4-hour minimum.
+- Parties and celebrations: Limo Lounge Party Sprinter, seats 16, $175/hour, 4-hour minimum.
+- Parties and celebrations: Pink Hummer Limo, seats 18, $295/hour, 4-hour minimum.
+- Parties and celebrations: Party Bus (28 Pax), seats 28, $250/hour, 4-hour minimum.
+- Executive, corporate and airport: Luxury SUV (Suburban), seats 6, $125/hour, 4-hour minimum.
+- Executive, corporate and airport: Maybach Jet Sprinter, seats 9, $295/hour, 4-hour minimum.
+- Executive, corporate and airport: Executive Black Sprinter, seats 14, $145/hour, 4-hour minimum.
+- Executive, corporate and airport: Executive White Sprinter, seats 14, $145/hour, 4-hour minimum.
+- Executive, corporate and airport: Mini Bus (24 Pax), seats 24, $185/hour, 4-hour minimum.
+- Executive, corporate and airport: Grech Executive Mini Coach (27 Pax), seats 27, $225/hour, 4-hour minimum.
+- Executive, corporate and airport: Executive Mini Coach (29 Pax), seats 29, $225/hour, 4-hour minimum.
+- Executive, corporate and airport: 56-Passenger Motorcoach, seats 56, $325/hour, 5-hour minimum.
+- Also chauffeured by the hour: Chrysler Limo, seats 8, $150/hour, 4-hour minimum.
+- Also chauffeured by the hour: Maybach Shuttle Sprinter, seats 8, $195/hour, 4-hour minimum.
+- A group larger than 56 uses two or more vehicles. Seats are seated guests; luggage and fit are confirmed with us.
+
 ## Services
 
 ### Scottsdale Golf Transportation
