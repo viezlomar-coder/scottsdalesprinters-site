@@ -1,0 +1,1 @@
+import{D as o,F as n}from"./index-C5zF2g_0.js";import{a as s}from"./fleetCanonical-E1lO2RVc.js";function m(r){return String(r??"").trim().toLowerCase()===o}function a(r,u,i={}){return n({purpose:i.purpose,vehicleSlug:r,baseMinimumHours:u,pickupDate:i.pickupDate??null})}function p(r,u){const i=s(r);return i===null?null:a(r,i,{purpose:u})}export{p as c,m as i,a as m};
