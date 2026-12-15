@@ -18,6 +18,38 @@ Disallow: /d/
 Disallow: /design-preview
 Allow: /
 
+User-agent: AdsBot-Google
+Disallow: /portal
+Disallow: /auth
+Disallow: /onboarding
+Disallow: /saved
+Disallow: /shared/
+Disallow: /confirmation
+Disallow: /invite/
+Disallow: /mockup/
+Disallow: /pay/
+Disallow: /l/
+Disallow: /office
+Disallow: /d/
+Disallow: /design-preview
+Allow: /
+
+User-agent: AdsBot-Google-Mobile
+Disallow: /portal
+Disallow: /auth
+Disallow: /onboarding
+Disallow: /saved
+Disallow: /shared/
+Disallow: /confirmation
+Disallow: /invite/
+Disallow: /mockup/
+Disallow: /pay/
+Disallow: /l/
+Disallow: /office
+Disallow: /d/
+Disallow: /design-preview
+Allow: /
+
 User-agent: Bingbot
 Disallow: /portal
 Disallow: /auth

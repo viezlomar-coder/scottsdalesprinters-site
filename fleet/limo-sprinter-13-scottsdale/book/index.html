@@ -41,39 +41,105 @@
 
     <meta name="geo.region" content="US-AZ" />
     <meta name="geo.placename" content="Scottsdale" />
+
+    <!-- Google tag (gtag.js): Consent Mode v2 defaults before gtag('js'), GA4 + Google Ads initialized in <head> -->
+    <script>
+      (function () {
+        var h = location.hostname.toLowerCase();
+        var isPublic = h === "scottsdalesprinters.com" || h === "www.scottsdalesprinters.com";
+        var p = location.pathname;
+        var isPrivate = /^\/(office(\/|$)|d\/|l\/|saved(\/|$)|shared\/|invite\/|auth(\/|$)|portal(\/|$)|onboarding(\/|$))/.test(p);
+        if (!isPublic || isPrivate || /[?&]key=/.test(location.search)) return;
+        window.dataLayer = window.dataLayer || [];
+        function gtag() {
+          window.dataLayer.push(arguments);
+        }
+        window.gtag = window.gtag || gtag;
+        var gpc = navigator && navigator.globalPrivacyControl === true;
+        var eea = ["AT","BE","BG","CH","CY","CZ","DE","DK","EE","ES","FI","FR","GB","GR","HR","HU","IE","IS","IT","LI","LT","LU","LV","MT","NL","NO","PL","PT","RO","SE","SI","SK"];
+        if (gpc) {
+          gtag("consent", "default", {
+            ad_storage: "denied",
+            ad_user_data: "denied",
+            ad_personalization: "denied",
+            analytics_storage: "granted",
+          });
+        } else {
+          gtag("consent", "default", {
+            ad_storage: "denied",
+            ad_user_data: "denied",
+            ad_personalization: "denied",
+            analytics_storage: "denied",
+            region: eea,
+          });
+          gtag("consent", "default", {
+            ad_storage: "granted",
+            ad_user_data: "granted",
+            ad_personalization: "granted",
+            analytics_storage: "granted",
+          });
+          try {
+            var raw = localStorage.getItem("sss-consent-mode-v2");
+            var stored = raw ? JSON.parse(raw) : null;
+            if (stored && stored.version === "consent-mode-v2") {
+              if (stored.choice === "accepted") {
+                gtag("consent", "update", { ad_storage: "granted", ad_user_data: "granted", ad_personalization: "granted", analytics_storage: "granted" });
+              } else if (stored.choice === "declined") {
+                gtag("consent", "update", { ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied", analytics_storage: "denied" });
+              } else if (stored.choice === "ads_denied") {
+                gtag("consent", "update", { ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied", analytics_storage: "granted" });
+              }
+            }
+          } catch (e) {}
+        }
+        gtag("js", new Date());
+        gtag("config", "G-483165Q16D", { groups: "ga4", anonymize_ip: true, send_page_view: false });
+        gtag("config", "AW-16926041414/qu4xCNzzpLAdEMbK-4Y_", {
+          groups: "ads_calls",
+          phone_conversion_number: "(623) 986-6339",
+          send_page_view: false,
+        });
+      })();
+    </script>
+    <script
+      id="sss-ga4-tag"
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-483165Q16D"
+      data-measurement-id="G-483165Q16D"
+      data-configured="true"
+    ></script>
     
     <!-- Mobile optimization -->
     <meta name="theme-color" content="#0a0a0a" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-    <script type="module" crossorigin src="/assets/index-C5zF2g_0.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-mdxxUVLK.css">
+    <script type="module" crossorigin src="/assets/index-B3Mla0_y.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DRKjAhHO.css">
       <title>Book Limo Party Sprinter (13 Pax) | Scottsdale Sprinters</title>
     <meta name="description" content="Book Limo Party Sprinter (13 Pax). Choose the date, the hours and the pickup address, then hold the vehicle with a deposit. Reserve online." />
     <meta name="robots" content="noindex" />
     <meta property="og:title" content="Book Limo Party Sprinter (13 Pax) | Scottsdale Sprinters" />
     <meta property="og:description" content="Book Limo Party Sprinter (13 Pax). Choose the date, the hours and the pickup address, then hold the vehicle with a deposit. Reserve online." />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://scottsdalesprinters.com/brand/wordmark-og-1200x630.png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Scottsdale Sprinters wordmark on black" />
+    <meta property="og:image" content="https://scottsdalesprinters.com/media/fleet/limo-sprinter-13-scottsdale/hero.jpg" />
+    <meta property="og:image:width" content="1500" />
+    <meta property="og:image:height" content="2000" />
+    <meta property="og:image:alt" content="Limo Party Sprinter (13 Pax) - Luxury Transportation" />
     <meta property="og:site_name" content="Scottsdale Sprinters" />
     <meta property="og:locale" content="en_US" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Book Limo Party Sprinter (13 Pax) | Scottsdale Sprinters" />
     <meta name="twitter:description" content="Book Limo Party Sprinter (13 Pax). Choose the date, the hours and the pickup address, then hold the vehicle with a deposit. Reserve online." />
-    <meta name="twitter:image" content="https://scottsdalesprinters.com/brand/wordmark-og-1200x630.png" />
-    <meta name="twitter:image:alt" content="Scottsdale Sprinters wordmark on black" />
+    <meta name="twitter:image" content="https://scottsdalesprinters.com/media/fleet/limo-sprinter-13-scottsdale/hero.jpg" />
+    <meta name="twitter:image:alt" content="Limo Party Sprinter (13 Pax) - Luxury Transportation" />
     <link rel="service-doc" type="text/plain" href="https://scottsdalesprinters.com/llms.txt" />
-    <style>html[data-js] [data-prerender]{display:none}</style>
     <style>a[href="#main"].sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}a[href="#main"].sr-only:focus{position:fixed;top:1rem;left:1rem;z-index:100;width:auto;height:auto;margin:0;padding:.5rem 1rem;overflow:visible;clip:auto;white-space:normal;background:hsl(var(--primary));color:hsl(var(--primary-foreground));border-radius:var(--radius);font:500 .875rem/1.25 system-ui,sans-serif;outline:2px solid hsl(var(--ring));outline-offset:2px}</style>
-    <script>(function(){var d=document.documentElement;d.setAttribute("data-js","");var r=function(){if(document.querySelector("[data-prerender]"))d.removeAttribute("data-js")};setTimeout(r,4000);addEventListener("error",function(e){if(e.target&&e.target.tagName==="SCRIPT")r()},true);var h=location.hostname;if(new RegExp("(?:^mirror-screen-dream\\.lovable\\.app$)|(?:^preview--[^.]+\\.lovable\\.app$)|(?:^[^.]+\\.lovable\\.app$)|(?:^[^.]+\\.lovableproject\\.com$)","i").test(h)){var m=document.head.querySelector('meta[name="robots"]');if(!m){m=document.createElement("meta");m.name="robots";document.head.appendChild(m);}m.content="noindex";}})();</script>
+    <script>(function(){var d=document.documentElement;d.setAttribute("data-js","");var r=function(){if(document.querySelector("[data-prerender]"))d.removeAttribute("data-js")};setTimeout(r,4000);addEventListener("error",function(e){if(e.target&&e.target.tagName==="SCRIPT")r()},true);var h=location.hostname;if(new RegExp("(?:^localhost$)|(?:^127\\.0\\.0\\.1$)|(?:^[^.]+\\.pages\\.dev$)","i").test(h)){var m=document.head.querySelector('meta[name="robots"]');if(!m){m=document.createElement("meta");m.name="robots";document.head.appendChild(m);}m.content="noindex";}})();</script>
     <script>(function(){var self="/fleet/limo-sprinter-13-scottsdale/book";var p=location.pathname.replace(/\/{2,}/g,"/");if(p.length>1)p=p.replace(/\/+$/,"");try{p=decodeURIComponent(p);}catch(e){}if(p===self)return;var h=document.head;var c=h.querySelector("link[rel='canonical']");if(c)c.parentNode.removeChild(c);var o=h.querySelector("meta[property='og:url']");if(o)o.parentNode.removeChild(o);var m=h.querySelector("meta[name='robots']");if(!m){m=document.createElement("meta");m.name="robots";h.appendChild(m);}m.content="noindex";document.title="Page Not Found | Scottsdale Sprinters";document.documentElement.setAttribute("data-fallback","");})();</script>
   </head>
 
   <body>
-    <div id="root"><a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:px-4 focus:py-2 focus:bg-primary focus:text-primary-foreground focus:rounded-md focus:shadow-lg focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 font-medium text-sm transition-none">Skip to main content</a><main id="main"><div data-prerender="/fleet/limo-sprinter-13-scottsdale/book" style="max-width:48rem;margin:0 auto;padding:2rem 1rem;font-family:system-ui,sans-serif;line-height:1.5"><h1>Book the Limo Party Sprinter (13 Pax)</h1><p>Scottsdale Sprinters is a Scottsdale chauffeured transportation company serving metro Phoenix. Reserve the Limo Party Sprinter (13 Pax) for up to 13 guests. Pick the date, the hours and the pickup address; what you pay at checkout depends on how you pay.</p><figure style="margin:1.5rem 0"><img src="/brand/wordmark-og-1200x630.png" alt="Scottsdale Sprinters wordmark on black" loading="lazy" width="1200" height="630" style="display:block;width:100%;height:auto"></figure><nav aria-label="Site links"><ul><li><a href="/fleet/limo-sprinter-13-scottsdale">Limo Party Sprinter (13 Pax)</a></li><li><a href="/fleet">Fleet</a></li><li><a href="/pricing">Pricing</a></li><li><a href="/contact">Contact</a></li></ul></nav></div><noscript><p style="max-width:48rem;margin:0 auto;padding:0 1rem;font-family:system-ui,sans-serif">Booking and live availability need JavaScript. <a href="tel:+16239866339">Call (623) 986-6339</a> to reserve by phone. Or <a href="/contact">request a quote</a>.</p></noscript><footer data-prerender="brand" style="max-width:48rem;margin:0 auto;padding:0 1rem 2rem;font-family:system-ui,sans-serif;font-size:.875rem"> <p>Scottsdale Sprinters is doing business as Scottsdale Sprinters Buses and Limos. Official site: scottsdalesprinters.com · <a href="tel:+16239866339" class="font-medium text-primary underline underline-offset-4">(623) 986-6339</a>.</p><nav aria-label="Explore the site"><ul style="display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;list-style:none;margin:0;padding:0"><li><a href="/guides">Scottsdale and Phoenix planning guides</a></li><li><a href="/service-area">Phoenix metro service areas</a></li><li><a href="/tours">Private Arizona day tours</a></li><li><a href="/experiences">Scottsdale group experiences</a></li><li><a href="/blog">The Journal: Arizona transportation notes</a></li><li><a href="/policies">Booking, privacy and cancellation policies</a></li><li><a href="/ride-rules">House rules for every ride</a></li></ul></nav><nav aria-label="Pages"><p>Services</p><ul style="display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;list-style:none;margin:0;padding:0"><li><a href="/services/golf-outing-sprinter-van-scottsdale" style="display:inline-flex;align-items:center;min-height:44px;min-width:44px">Scottsdale Golf Transportation</a></li><li><a href="/services/phoenix-scottsdale-to-sedona-private-transportation" style="display:inline-flex;align-items:center;min-height:44px;min-width:44px">Phoenix &amp; Scottsdale to Sedona Private Transportation</a></li><li><a href="/services/phoenix-sprinter-van-service" style="display:inline-flex;align-items:center;min-height:44px;min-width:44px">Phoenix Sprinter Van Service With Driver</a></li><li><a href="/services/phoenix-mesa-gateway-airport-group-transportation" style="display:inline-flex;align-items:center;min-height:44px;min-width:44px">Mesa Gateway Airport Group Transportation</a></li><li><a href="/services/scottsdale-party-bus-rental" style="display:inline-flex;align-items:center;min-height:44px;min-width:44px">Scottsdale Party Bus Rental</a></li><li><a href="/services/corporate-transportation-scottsdale" style="display:inline-flex;align-items:center;min-height:44px;min-width:44px">Scottsdale Corporate &amp; Convention Transportation</a></li><li><a href="/services/scottsdale-executive-minibus-group-shuttle" style="display:inline-flex;align-items:center;min-height:44px;min-width:44px">Scottsdale Executive Minibus &amp; Group Shuttle</a></li><li><a href="/services/bachelorette-party-sprinter-scottsdale" style="display:inline-flex;align-items:center;min-height:44px;min-width:44px">Bachelorette Party Sprinter Van Scottsdale</a></li><li><a href="/services/wedding-transportation-scottsdale" style="display:inline-flex;align-items:center;min-height:44px;min-width:44px">Wedding Transportation Scottsdale</a></li><li><a href="/services/birthday-party-sprinter-van-scottsdale" style="display:inline-flex;align-items:center;min-height:44px;min-width:44px">Birthday Party Sprinter Van Scottsdale</a></li><li><a href="/services/phoenix-airport-sprinter-van" style="display:inline-flex;align-items:center;min-height:44px;min-width:44px">Phoenix Sky Harbor &amp; SDL Transportation</a></li><li><a href="/services/scottsdale-nightlife-transportation" style="display:inline-flex;align-items:center;min-height:44px;min-width:44px">Scottsdale Nightlife Transportation</a></li><li><a href="/services/scottsdale-chauffeur-service" style="display:inline-flex;align-items:center;min-height:44px;min-width:44px">Scottsdale Chauffeur Service</a></li><li><a href="/services/bachelor-party-transportation-scottsdale" style="display:inline-flex;align-items:center;min-height:44px;min-width:44px">Bachelor Party Transportation Scottsdale</a></li><li><a href="/services/scottsdale-sprinter-van-rental" style="display:inline-flex;align-items:center;min-height:44px;min-width:44px">Scottsdale Sprinter Van Rental</a></li></ul><p>Service areas</p><ul style="display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;list-style:none;margin:0;padding:0"><li><a href="/service-areas/scottsdale" style="display:inline-flex;align-items:center;min-height:44px;min-width:44px">Scottsdale</a></li><li><a href="/service-areas/phoenix" style="display:inline-flex;align-items:center;min-height:44px;min-width:44px">Phoenix</a></li><li><a href="/service-areas/paradise-valley" style="display:inline-flex;align-items:center;min-height:44px;min-width:44px">Paradise Valley</a></li><li><a href="/service-areas/tempe" style="display:inline-flex;align-items:center;min-height:44px;min-width:44px">Tempe</a></li><li><a href="/service-areas/mesa" style="display:inline-flex;align-items:center;min-height:44px;min-width:44px">Mesa</a></li><li><a href="/service-areas/chandler" style="display:inline-flex;align-items:center;min-height:44px;min-width:44px">Chandler</a></li><li><a href="/service-areas/gilbert" style="display:inline-flex;align-items:center;min-height:44px;min-width:44px">Gilbert</a></li><li><a href="/service-areas/glendale" style="display:inline-flex;align-items:center;min-height:44px;min-width:44px">Glendale</a></li><li><a href="/service-areas/cave-creek" style="display:inline-flex;align-items:center;min-height:44px;min-width:44px">Cave Creek</a></li><li><a href="/service-areas/san-tan-valley" style="display:inline-flex;align-items:center;min-height:44px;min-width:44px">San Tan Valley</a></li></ul><p>Company</p><ul style="display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;list-style:none;margin:0;padding:0"><li><a href="/" style="display:inline-flex;align-items:center;min-height:44px;min-width:44px">Home</a></li><li><a href="/services" style="display:inline-flex;align-items:center;min-height:44px;min-width:44px">Services</a></li><li><a href="/about" style="display:inline-flex;align-items:center;min-height:44px;min-width:44px">About</a></li><li><a href="/reviews" style="display:inline-flex;align-items:center;min-height:44px;min-width:44px">Reviews</a></li><li><a href="/faq" style="display:inline-flex;align-items:center;min-height:44px;min-width:44px">FAQ</a></li></ul><p>Guides</p><ul style="display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;list-style:none;margin:0;padding:0"><li><a href="/guides/scottsdale-limo-service" style="display:inline-flex;align-items:center;min-height:44px;min-width:44px">Limo service in Scottsdale and Phoenix</a></li><li><a href="/guides/arizona-charter-bus-company" style="display:inline-flex;align-items:center;min-height:44px;min-width:44px">Arizona Charter Bus Company</a></li></ul></nav></footer></main></div>
+    <div id="root"><a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:px-4 focus:py-2 focus:bg-primary focus:text-primary-foreground focus:rounded-md focus:shadow-lg focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 font-medium text-sm transition-none">Skip to main content</a><main id="main"><div data-prerender="/fleet/limo-sprinter-13-scottsdale/book" style="max-width:48rem;margin:0 auto;padding:2rem 1rem;font-family:system-ui,sans-serif;line-height:1.5"><h1>Book the Limo Party Sprinter (13 Pax)</h1><p>Scottsdale Sprinters is a Scottsdale chauffeured transportation company serving metro Phoenix. Reserve the Limo Party Sprinter (13 Pax) for up to 13 guests. Pick the date, the hours and the pickup address; what you pay at checkout depends on how you pay.</p><figure style="margin:1.5rem 0"><picture><source type="image/avif" srcset="/media/fleet/limo-sprinter-13-scottsdale/hero.320.avif 320w, /media/fleet/limo-sprinter-13-scottsdale/hero.480.avif 480w, /media/fleet/limo-sprinter-13-scottsdale/hero.768.avif 768w, /media/fleet/limo-sprinter-13-scottsdale/hero.1280.avif 1280w, /media/fleet/limo-sprinter-13-scottsdale/hero.avif 1500w" sizes="(min-width: 50rem) 46rem, calc(100vw - 2rem)"><source type="image/webp" srcset="/media/fleet/limo-sprinter-13-scottsdale/hero.320.webp 320w, /media/fleet/limo-sprinter-13-scottsdale/hero.480.webp 480w, /media/fleet/limo-sprinter-13-scottsdale/hero.768.webp 768w, /media/fleet/limo-sprinter-13-scottsdale/hero.1280.webp 1280w, /media/fleet/limo-sprinter-13-scottsdale/hero.webp 1500w" sizes="(min-width: 50rem) 46rem, calc(100vw - 2rem)"><img src="/media/fleet/limo-sprinter-13-scottsdale/hero.jpg" alt="Limo Party Sprinter (13 Pax) - Luxury Transportation" loading="lazy" width="1500" height="2000" sizes="(min-width: 50rem) 46rem, calc(100vw - 2rem)" style="display:block;width:100%;height:auto"></picture></figure><nav aria-label="Site links"><ul><li><a href="/fleet/limo-sprinter-13-scottsdale">Limo Party Sprinter (13 Pax)</a></li><li><a href="/fleet">Fleet</a></li><li><a href="/pricing">Pricing</a></li><li><a href="/contact">Contact</a></li></ul></nav></div><footer data-prerender="brand" style="max-width:48rem;margin:0 auto;padding:0 1rem 2rem;font-family:system-ui,sans-serif;font-size:.875rem"> <p data-nosnippet>Scottsdale Sprinters is doing business as Scottsdale Sprinters Buses and Limos. Official site: scottsdalesprinters.com · <a href="tel:+16239866339" class="font-medium text-primary underline underline-offset-4">(623) 986-6339</a>.</p><nav aria-label="Explore the site"><ul style="display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;list-style:none;margin:0;padding:0"><li><a href="/guides">Scottsdale and Phoenix planning guides</a></li><li><a href="/service-area">Phoenix metro service areas</a></li><li><a href="/tours">Private Arizona day tours</a></li><li><a href="/experiences">Scottsdale group experiences</a></li><li><a href="/blog">The Journal: Arizona transportation notes</a></li><li><a href="/policies">Booking, privacy and cancellation policies</a></li><li><a href="/ride-rules">House rules for every ride</a></li></ul></nav><nav aria-label="Pages"><p>Services</p><ul style="display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;list-style:none;margin:0;padding:0"><li><a href="/services/phoenix-airport-sprinter-van" style="display:inline-flex;align-items:center;min-height:44px;min-width:44px">Phoenix Sky Harbor &amp; SDL Transportation</a></li><li><a href="/services/scottsdale-party-bus-rental" style="display:inline-flex;align-items:center;min-height:44px;min-width:44px">Scottsdale Party Bus Rental</a></li></ul><p>Service areas</p><ul style="display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;list-style:none;margin:0;padding:0"><li><a href="/service-areas/scottsdale" style="display:inline-flex;align-items:center;min-height:44px;min-width:44px">Scottsdale</a></li></ul><p>Company</p><ul style="display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;list-style:none;margin:0;padding:0"><li><a href="/fleet" style="display:inline-flex;align-items:center;min-height:44px;min-width:44px">Fleet</a></li><li><a href="/services" style="display:inline-flex;align-items:center;min-height:44px;min-width:44px">Services</a></li><li><a href="/pricing" style="display:inline-flex;align-items:center;min-height:44px;min-width:44px">Pricing</a></li><li><a href="/reviews" style="display:inline-flex;align-items:center;min-height:44px;min-width:44px">Reviews</a></li><li><a href="/about" style="display:inline-flex;align-items:center;min-height:44px;min-width:44px">About</a></li><li><a href="/contact" style="display:inline-flex;align-items:center;min-height:44px;min-width:44px">Contact</a></li><li><a href="/faq" style="display:inline-flex;align-items:center;min-height:44px;min-width:44px">FAQ</a></li></ul><p>Guides</p><ul style="display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;list-style:none;margin:0;padding:0"><li><a href="/guides/scottsdale-limo-service" style="display:inline-flex;align-items:center;min-height:44px;min-width:44px">Limo service in Scottsdale and Phoenix</a></li></ul></nav></footer></main></div>
   </body>
 </html>

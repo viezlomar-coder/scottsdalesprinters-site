@@ -52,36 +52,103 @@
       content="Premium luxury limo and transportation services in Scottsdale & Phoenix. Professional chauffeurs, transparent pricing."
     />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://scottsdalesprinters.com/brand/wordmark-og-1200x630.png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
+    <meta property="og:image" content="https://scottsdalesprinters.com/media/fleet/executive-sprinter-scottsdale/hero.jpg" />
+    <meta property="og:image:width" content="1124" />
+    <meta property="og:image:height" content="2000" />
     <meta
       property="og:image:alt"
-      content="Scottsdale Sprinters wordmark on black"
+      content="Scottsdale Sprinters Executive Black Sprinter in Scottsdale, Arizona"
     />
     <meta property="og:url" content="https://scottsdalesprinters.com" />
     <meta property="og:site_name" content="Scottsdale Sprinters" />
     <meta property="og:locale" content="en_US" />
 
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="https://scottsdalesprinters.com/brand/wordmark-og-1200x630.png" />
+    <meta name="twitter:image" content="https://scottsdalesprinters.com/media/fleet/executive-sprinter-scottsdale/hero.jpg" />
     <meta
       name="twitter:image:alt"
-      content="Scottsdale Sprinters wordmark on black"
+      content="Scottsdale Sprinters Executive Black Sprinter in Scottsdale, Arizona"
     />
+
+    <!-- Google tag (gtag.js): Consent Mode v2 defaults before gtag('js'), GA4 + Google Ads initialized in <head> -->
+    <script>
+      (function () {
+        var h = location.hostname.toLowerCase();
+        var isPublic = h === "scottsdalesprinters.com" || h === "www.scottsdalesprinters.com";
+        var p = location.pathname;
+        var isPrivate = /^\/(office(\/|$)|d\/|l\/|saved(\/|$)|shared\/|invite\/|auth(\/|$)|portal(\/|$)|onboarding(\/|$))/.test(p);
+        if (!isPublic || isPrivate || /[?&]key=/.test(location.search)) return;
+        window.dataLayer = window.dataLayer || [];
+        function gtag() {
+          window.dataLayer.push(arguments);
+        }
+        window.gtag = window.gtag || gtag;
+        var gpc = navigator && navigator.globalPrivacyControl === true;
+        var eea = ["AT","BE","BG","CH","CY","CZ","DE","DK","EE","ES","FI","FR","GB","GR","HR","HU","IE","IS","IT","LI","LT","LU","LV","MT","NL","NO","PL","PT","RO","SE","SI","SK"];
+        if (gpc) {
+          gtag("consent", "default", {
+            ad_storage: "denied",
+            ad_user_data: "denied",
+            ad_personalization: "denied",
+            analytics_storage: "granted",
+          });
+        } else {
+          gtag("consent", "default", {
+            ad_storage: "denied",
+            ad_user_data: "denied",
+            ad_personalization: "denied",
+            analytics_storage: "denied",
+            region: eea,
+          });
+          gtag("consent", "default", {
+            ad_storage: "granted",
+            ad_user_data: "granted",
+            ad_personalization: "granted",
+            analytics_storage: "granted",
+          });
+          try {
+            var raw = localStorage.getItem("sss-consent-mode-v2");
+            var stored = raw ? JSON.parse(raw) : null;
+            if (stored && stored.version === "consent-mode-v2") {
+              if (stored.choice === "accepted") {
+                gtag("consent", "update", { ad_storage: "granted", ad_user_data: "granted", ad_personalization: "granted", analytics_storage: "granted" });
+              } else if (stored.choice === "declined") {
+                gtag("consent", "update", { ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied", analytics_storage: "denied" });
+              } else if (stored.choice === "ads_denied") {
+                gtag("consent", "update", { ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied", analytics_storage: "granted" });
+              }
+            }
+          } catch (e) {}
+        }
+        gtag("js", new Date());
+        gtag("config", "G-483165Q16D", { groups: "ga4", anonymize_ip: true, send_page_view: false });
+        gtag("config", "AW-16926041414/qu4xCNzzpLAdEMbK-4Y_", {
+          groups: "ads_calls",
+          phone_conversion_number: "(623) 986-6339",
+          send_page_view: false,
+        });
+      })();
+    </script>
+    <script
+      id="sss-ga4-tag"
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-483165Q16D"
+      data-measurement-id="G-483165Q16D"
+      data-configured="true"
+    ></script>
     
     <!-- Mobile optimization -->
     <meta name="theme-color" content="#0a0a0a" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-    <script type="module" crossorigin src="/assets/index-C5zF2g_0.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-mdxxUVLK.css">
+    <script type="module" crossorigin src="/assets/index-B3Mla0_y.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DRKjAhHO.css">
       <title>Moved to Sonoran Desert sunset tour | Scottsdale Sprinters</title>
     <meta name="robots" content="noindex, follow">
     <link rel="canonical" href="https://scottsdalesprinters.com/tours/saguaro-desert-sunset">
     <meta http-equiv="refresh" content="0; url=/tours/saguaro-desert-sunset">
-    <script>location.replace("/tours/saguaro-desert-sunset");</script>
+    <script>location.replace("/tours/saguaro-desert-sunset"+location.search+location.hash);</script>
   </head>
 
   <body>
