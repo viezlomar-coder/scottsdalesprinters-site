@@ -1,6 +1,6 @@
 {
   "schema": "catalog-snapshot.1",
-  "capturedAt": "2026-12-15T20:26:24.995Z",
+  "capturedAt": "2026-12-15T20:42:10.032Z",
   "source": "supabase",
   "tables": {
     "vehicles": [
