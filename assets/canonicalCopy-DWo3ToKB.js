@@ -1,0 +1,1 @@
+import"./fleetCanonical-E1lO2RVc.js";import{T as r}from"./transferDistance-DAS_lav6.js";const t=`flat within ${r} road miles from pickup to drop-off; longer transfers are priced from the drive with the empty return included`,i=`priced as a trip, ${t}`;export{i as T,t as a};

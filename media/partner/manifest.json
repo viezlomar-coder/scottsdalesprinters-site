@@ -198,5 +198,35 @@
     "credit": "Photo by Eden Aviv (CC0)",
     "licence": "CC0 — {{self|cc-zero}}",
     "source": "https://commons.wikimedia.org/wiki/File:Superstition_Mountains_in_Apache_Junction.jpg"
+  },
+  {
+    "escape": "antelope-canyon-horseshoe-bend",
+    "stop": "Horseshoe Bend",
+    "path": "/media/partner/antelope-canyon-horseshoe-bend/horseshoe-bend.jpg",
+    "width": 2400,
+    "height": 1598,
+    "credit": "NPS / Brent & Dawn Davis — public domain",
+    "licence": "Public domain — NPGallery Constraints Information: Public domain:Full Granting Rights",
+    "source": "https://npgallery.nps.gov/AssetDetail/aa4e55ce-aa2c-4c77-96da-08872c5e2c6d"
+  },
+  {
+    "escape": "flagstaff-snow-day",
+    "stop": "San Francisco Peaks",
+    "path": "/media/partner/flagstaff-snow-day/san-francisco-peaks-winter.jpg",
+    "width": 2400,
+    "height": 1600,
+    "credit": "U.S. Forest Service photo by Deborah Lee Soltesz, Coconino National Forest — public domain",
+    "licence": "Public Domain Mark 1.0 — official Coconino National Forest Flickr",
+    "source": "https://www.flickr.com/photos/coconinonationalforest/31314550780/"
+  },
+  {
+    "escape": "montezuma-castle",
+    "stop": "Montezuma Castle",
+    "path": "/media/partner/montezuma-castle/montezuma-castle.jpg",
+    "width": 1542,
+    "height": 1024,
+    "credit": "NPS Photo / Sharlot Hart — public domain",
+    "licence": "Public domain — NPGallery Constraints Information: Public domain:Full Granting Rights",
+    "source": "https://npgallery.nps.gov/AssetDetail/ff903d8a-155d-451f-6790-9b66c5c7ca6b"
   }
 ]
