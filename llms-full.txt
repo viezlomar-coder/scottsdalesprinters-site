@@ -2,7 +2,7 @@
 
 > Every public fact about Scottsdale Sprinters in one document: the fleet with seated capacities and hourly rates, the services, experiences and day tours we sell, how pricing works, the policies, the house rules, the FAQ and how to reach a person. Generated at build from the same data as https://scottsdalesprinters.com/sitemap.xml.
 
-Generated: 2026-12-28. Canonical site: https://scottsdalesprinters.com. Indexable pages: 259.
+Generated: 2026-12-28. Canonical site: https://scottsdalesprinters.com. Indexable pages: 258.
 
 ## The business
 
@@ -392,7 +392,6 @@ Generated: 2026-12-28. Canonical site: https://scottsdalesprinters.com. Indexabl
 - [Desert Diamond Arena Parking & Shows | Scottsdale Sprinters](https://scottsdalesprinters.com/guides/venues/desert-diamond-arena): Desert Diamond Arena: Parking, Upcoming Shows and Concert Rides. Lots, doors, the upcoming shows and a chauffeured ride. Reserve online.
 - [Phoenix Haunted Houses & Rides | Scottsdale Sprinters](https://scottsdalesprinters.com/guides/halloween-haunted-houses-phoenix): Phoenix haunted houses guide (Fear Farm, 13th Floor, The Crypt): dates, parking tips & private 21+ BYOB party bus rides from $175/hr. 5.0★ (657+).
 - [Innings Festival 2027 Parking & Rides | Scottsdale Sprinters](https://scottsdalesprinters.com/guides/innings-festival-transportation): Innings Festival 2027: parking, rideshare and getting there. Feb 26–28 dates, noon gates, road closures and light rail, or a chauffeured ride. Reserve online.
-- [Jonas Brothers Phoenix 2026: Parking | Scottsdale Sprinters](https://scottsdalesprinters.com/guides/jonas-brothers-phoenix-2026): Jonas Brothers in Phoenix, November 27, 2026: Desert Diamond Arena parking, doors and the ride. Doors 6:30, show 7:30, the arena lots. Reserve online.
 - [M3F Festival 2027 Parking & Rides | Scottsdale Sprinters](https://scottsdalesprinters.com/guides/m3f-festival-transportation): M3F Festival 2027: parking, rideshare and getting there. March 5–6 dates, no festival parking, light rail and bag rules, or a chauffeured ride. Reserve online.
 - [Mesa Amphitheatre Parking and Events | Scottsdale Sprinters](https://scottsdalesprinters.com/guides/venues/mesa-amphitheatre): Mesa Amphitheatre Parking Guide: Drop-Off, the Lawn and Upcoming Events. Parking, light rail, bag policy, the lawn and a chauffeured ride. Reserve online.
 - [Mesa Marathon 2027: Route, Race Buses | Scottsdale Sprinters](https://scottsdalesprinters.com/guides/mesa-marathon): Mesa Marathon 2027: route, start lines, race buses and finish. Feb 13, 2027: start times, the Sloan Park buses, road closures and the ride. Reserve online.
@@ -895,7 +894,6 @@ Yes, a short list: no smoking or vaping, no eating inside the vehicle, no standi
 - https://scottsdalesprinters.com/guides/venues/desert-diamond-arena
 - https://scottsdalesprinters.com/guides/halloween-haunted-houses-phoenix
 - https://scottsdalesprinters.com/guides/innings-festival-transportation
-- https://scottsdalesprinters.com/guides/jonas-brothers-phoenix-2026
 - https://scottsdalesprinters.com/guides/m3f-festival-transportation
 - https://scottsdalesprinters.com/guides/venues/mesa-amphitheatre
 - https://scottsdalesprinters.com/guides/mesa-marathon

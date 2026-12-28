@@ -23,8 +23,7 @@ All rates are hourly with a chauffeur included. No hidden fees — taxes only.
 ## Rules
 
 - Hourly billing, 4-hour minimum (5 hours on the 56-Passenger Motorcoach).
-- Free hours: book 7+ hours and get 1 free, 12+ hours gets 2 free, 15+ hours gets 3 free.
+- Free hours (standard dates only, applied automatically at checkout): book 7+ hours and get 1 free, 12+ hours gets 2 free, 15+ hours gets 3 free. Does not apply to special events or peak event dates (such as NYE, Fiesta Bowl, WM Phoenix Open, Barrett-Jackson, or Decadence Arizona), which are billed at actual hours at event rates.
 - Book both transfer legs together and the return leg is 20% off.
-- No fees — taxes only.
-- A 50% deposit confirms the booking.
-- The balance is charged automatically 48 hours before pickup.
+- No fees — 8% Arizona sales tax only.
+- How the rest settles depends on how you pay: on a card, a 50% deposit holds the date and your written confirmation sets out the balance and its timing; paying in full at checkout leaves nothing else due before your ride; a payment link from the reservations desk opens that same checkout.
