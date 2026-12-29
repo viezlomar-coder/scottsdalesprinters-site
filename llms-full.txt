@@ -409,7 +409,7 @@ Generated: 2026-12-29. Canonical site: https://scottsdalesprinters.com. Indexabl
 
 ## Policies
 
-Last updated September 2026. Source: https://scottsdalesprinters.com/policies
+Last updated December 2026. Source: https://scottsdalesprinters.com/policies
 
 ### Terms of service
 
@@ -489,28 +489,15 @@ The site uses cookies to keep you signed in and to understand which pages people
 
 ### Cancellation policy
 
-Every reservation is held by the payment you make at checkout. Major-event dates run a 60-day window: what you paid to hold the date is non-refundable and anything left comes back if you cancel 60 or more days out.
+A 50 percent deposit reserves your vehicle and is non-refundable if you cancel, though we can move your booking to another available date. If Scottsdale Sprinters ever has to cancel due to a mechanical or operational issue, we provide an equivalent or upgraded vehicle or a full refund.
 
-#### Standard trips
-SUVs and single-vehicle Sprinter bookings — airport, point-to-point or hourly.
-14 or more days before pickup: full refund — no fee, no questions.
-Between 72 hours and 14 days: we keep the deposit and refund the rest.
-Inside 72 hours, or a no-show: we can’t refund, because the vehicle has been off the market for you.
+#### All reservations
+A 50 percent deposit reserves your vehicle and is non-refundable if you cancel, though we can move your booking to another available date. If Scottsdale Sprinters ever has to cancel due to a mechanical or operational issue, we provide an equivalent or upgraded vehicle or a full refund.
 
-#### Large groups and party buses
-Any booking of 20 or more passengers, two or more vehicles, or a wedding.
-30 or more days out: full refund.
-Between 14 and 30 days: we keep the deposit and refund the rest.
-Inside 14 days, or a no-show: no refund.
-
-#### Event cancellation, a 60-day window
-These terms apply to major-event bookings only.
-On a major-event booking, the deposit is non-refundable.
-60 or more days before the event: the balance is refunded in full and we keep the deposit.
-Inside 60 days, or a no-show: nothing is refunded.
+#### Major-event dates
+A 50 percent deposit reserves your vehicle and is non-refundable if you cancel, though we can move your booking to another available date. If Scottsdale Sprinters ever has to cancel due to a mechanical or operational issue, we provide an equivalent or upgraded vehicle or a full refund.
 If we ever cancel on our side, you get 100% back.
 The dates: Barrett-Jackson Scottsdale, WM Phoenix Open, Cactus League spring training weekend, New Year's Eve, Prom weekend. Prom weekends are Fridays and Saturdays in April and May; spring-training weekends are Saturdays and Sundays through the Cactus League season. Super Bowl week joins the list for any year the game is played in the Valley.
-Most Scottsdale operators make these dates non-refundable the moment you book. We don’t.
 
 #### Need to move it instead?
 Ask us 72 or more hours ahead and we’ll move your date once, free, subject to availability — your deposit comes with you and the new date’s rate applies. That’s usually the better call. Inside 72 hours a date change is treated as a cancellation. Time, pickup address and vehicle changes are handled by the reservations team at any time, subject to availability.
@@ -606,7 +593,7 @@ Listed rates on the site are standard rates for regular days. Major events and p
 ### Cancellations and refunds
 
 #### What is your cancellation policy?
-Cancel 14 or more days before pickup and you get a full refund. Between 72 hours and 14 days we keep the deposit and refund the rest; inside 72 hours the reservation is non-refundable. Large groups, party buses and weddings (20+ passengers or two or more vehicles) get a full refund 30 or more days out and keep-the-deposit terms down to 14 days. Major-event dates — Barrett-Jackson Scottsdale, WM Phoenix Open, Cactus League spring training weekend, New Year's Eve, Prom weekend — run on a longer window of 60 days, and the deposit there is non-refundable: cancel 60 or more days ahead and the balance is refunded; inside 60 days nothing is refunded. If we ever cancel on our side, you get 100% back.
+A 50 percent deposit reserves your vehicle and is non-refundable if you cancel, though we are happy to move your booking to a new available date. If Scottsdale Sprinters ever has to cancel due to a mechanical or operational issue, we will provide an equivalent or upgraded vehicle or a full refund.
 
 #### How do I cancel my booking?
 Cancel with the link in your Scottsdale Sprinters confirmation email, or call or text (623) 986-6339. We confirm every cancellation in writing.

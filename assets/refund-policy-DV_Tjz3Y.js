@@ -1,0 +1,1 @@
+const U="2026-12-26.2";const n=72,s=20,O=2,E=72;function R(_,t){return(new Date(_).getTime()-t.getTime())/36e5}function e(_,t=new Date){return R(_,t)<24}export{E as F,s as L,n as P,U as R,O as a,e as i};
